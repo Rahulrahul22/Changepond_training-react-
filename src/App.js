@@ -4,6 +4,10 @@ import ClickCounter from './components/ClickCounter';
 import HoverCounterComp from './components/HoverCounterComp';
 import HOCComp from './components/HOCComp';
 import ToggleImage from './components/ToggleComp';
+import ChangeImageComp from './components/ChangeImageComp';
+import FriendComp from './components/FriendComp';
+import RahulComp from './components/RahulComp';
+import CounterComp from './components/CounterComp';
 function App() {
   return (
     <div className="App">
@@ -22,10 +26,13 @@ function App() {
         </a>
       </header> */}
 
-     <HoverCounterComp></HoverCounterComp>
+     {/* <HoverCounterComp></HoverCounterComp>
      <ClickCounter></ClickCounter>
      <ToggleImage></ToggleImage>
-
+     <ChangeImageComp></ChangeImageComp>
+     <CounterComp></CounterComp>
+     <FriendComp fname="Rahul" email="rahul@gmail.com" contact={6382345224} city="chennai"></FriendComp>
+     <RahulComp fname="Anto" lname="Rahul" email="ahul@gmail.com" contact={6382345224} city="chennai"></RahulComp> */}
     </div>
   );
 }

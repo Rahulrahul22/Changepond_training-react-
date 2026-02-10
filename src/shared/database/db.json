@@ -1,12 +1,6 @@
 {
   "products": [
     {
-      "id": "1",
-      "pname": "Laptop",
-      "pprice": 55000,
-      "pcompany": "HP"
-    },
-    {
       "id": "3",
       "pname": "Keyboard",
       "pprice": 500,
@@ -26,15 +20,21 @@
     },
     {
       "id": "6",
-      "pname": "CPU",
+      "pname": "mouse",
       "pprice": 7000,
       "pcompany": "HP"
     },
     {
-      "id": "e879",
+      "id": "2a05",
       "pname": "Rahul",
-      "pprice": "5000000",
-      "pcompany": "changepon"
+      "pprice": "7000",
+      "pcompany": "changepond"
+    },
+    {
+      "id": "7fd8",
+      "pname": "CPU",
+      "pprice": "55000",
+      "pcompany": "HP"
     }
   ],
   "users": [

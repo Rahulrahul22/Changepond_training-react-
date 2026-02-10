@@ -15,7 +15,7 @@ const DashboardComp = () => {
                 <Outlet/>
             </div>
             <div className="card-footer border-primary">
-                card footer
+              
             </div>
             
         </div>
